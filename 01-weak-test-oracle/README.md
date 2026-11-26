@@ -5,6 +5,7 @@
 > **Resumen (ES):** Una prueba de pago en efectivo pasaba en verde aunque la venta no se registrara. Reemplacé la validación visual por una validación contra la respuesta del backend, la crucé con la base de datos y la regresé en 12+ tenants. Incluye los caminos que no funcionaron.
  
 **Role:** QA automation (tech lead of the QA area) · **Stack:** Playwright, TypeScript, SQL · **Worked with:** Claude as a pairing assistant
+**Date:** 24 November 2026
 **Context:** multi-tenant ticketing platform, E2E suite shared by 18 tenants across 3 countries.
  
 **TL;DR**
